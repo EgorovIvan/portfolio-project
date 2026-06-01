@@ -1,0 +1,27 @@
+@use "variables" as *;
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-icon-text {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+@mixin block-outline {
+  border: 1px solid $border-color-st;
+  border-radius: 8px;
+  box-shadow:
+    rgba(153, 102, 255, 0.3) 3px 3px,
+    rgba(153, 102, 255, 0.2) 6px 6px,
+    rgba(153, 102, 255, 0.1) 9px 9px,
+    rgba(153, 102, 255, 0.05) 12px 12px;
+}
+
+@mixin primary-box-shadow {
+  box-shadow: rgba(255, 255, 255, 0.3) 0px 8px 24px;
+}

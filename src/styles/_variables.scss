@@ -1,0 +1,32 @@
+$primary-color: #22c55e; // современный зелёный акцент (в духе крупных финтех-проектов)
+$background-color: linear-gradient(
+  180deg,
+  #020617 0%,
+  #020617 40%,
+  #020617 100%
+);
+$bg-block-color: rgba(15, 23, 42, 0.9); // тёмные блоки (slate-900)
+$bg-btn-color: #111827; // тёмные кнопки/выделения
+$bg-row-color: #020617; // фон для заголовков таблиц
+$secondary-color: #0b1220;
+
+$title-color-dark: #0f172a;
+$title-color-gray: rgba(148, 163, 184, 0.9); // slate-400
+$title-color-green: $primary-color;
+
+$text-color: #e5e7eb; // основной текст (gray-200)
+$text-color-green: $primary-color;
+$text-color-red: #f97373;
+$text-color-purple: #8b5cf6; // более мягкий фиолетовый
+
+$exchange-binance: rgb(249, 183, 54);
+$exchange-kcs: rgb(65, 230, 175);
+
+$border-color-st: rgba(148, 163, 184, 0.4);
+
+$sidebar-bg: #020617;
+$card-bg: #020617;
+
+$primary-font: 'Poppins', sans-serif;
+
+$transition-speed: 0.3s;

@@ -1,0 +1,151 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.open-orders-table {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  background: $bg-block-color;
+  border-collapse: collapse;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+
+    thead {
+      overflow: hidden;
+      background: $bg-row-color;
+
+      th {
+        padding: 12px;
+        text-align: left;
+        color: $text-color-green;
+        cursor: pointer;
+        font-size: 16px;
+        position: sticky;
+        top: 0;
+        background: $bg-row-color;
+        box-shadow: 0 2px 2px -1px rgba(0,0,0,0.1);
+        z-index: 1;
+      }
+    }
+
+    tbody {
+      tr {
+        &.even {
+          background: $bg-btn-color;
+        }
+
+        &.odd {
+          background-color: transparent;
+        }
+
+        td {
+          padding: 8px;
+          color: $text-color;
+          font-size: 16px;
+          line-height: 1.2;
+          white-space: nowrap;
+
+          button.cancel-button {
+            background-color: $text-color-red;
+            color: $text-color;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+
+            &:hover {
+              background-color: #ff7875;
+            }
+          }
+        }
+      }
+      .status {
+        text-transform: capitalize;
+
+        &.live {
+          color: #1db954;
+        }
+
+        &.canceled {
+          color: #ff4d4f;
+        }
+
+        &.filled {
+          color: #4d9eff;
+        }
+      }
+    }
+  }
+  .side {
+    &.buy {
+      color: #1db954;
+    }
+
+    &.sell {
+      color: #ff4d4f;
+    }
+  }
+  .action-button {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+    font-size: 13px;
+    min-width: 80px;
+
+    &.buy {
+      background-color: rgba(29, 185, 84, 0.2);
+      color: #1db954;
+      border: 1px solid #1db954;
+
+      &:hover:not(:disabled) {
+        background-color: rgba(29, 185, 84, 0.3);
+      }
+    }
+
+    &.sell {
+      background-color: rgba(255, 77, 79, 0.2);
+      color: #ff4d4f;
+      border: 1px solid #ff4d4f;
+
+      &:hover:not(:disabled) {
+        background-color: rgba(255, 77, 79, 0.3);
+      }
+    }
+
+    &:disabled {
+      background-color: #333 !important;
+      color: #666 !important;
+      border-color: #666 !important;
+      cursor: not-allowed;
+    }
+  }
+
+  .loading, .error, .empty {
+    padding: 20px;
+    text-align: center;
+    background-color: #252525;
+    border-radius: 4px;
+    margin: 10px 0;
+  }
+
+  .loading {
+    color: #aaa;
+  }
+
+  .error {
+    color: #ff4d4f;
+    border: 1px solid #ff4d4f;
+  }
+
+  .empty {
+    color: #aaa;
+    font-style: italic;
+  }
+}

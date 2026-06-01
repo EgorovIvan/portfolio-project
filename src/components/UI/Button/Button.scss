@@ -1,0 +1,38 @@
+.btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.63rem;
+  width: 100%;
+  height: 4.38rem;
+  color: rgb(0, 0, 0);
+  //font-family: Poppins;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 125%;
+  text-align: left;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, rgb(246, 190, 118), rgb(246, 190, 118));
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Плавный переход для всех свойств */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Легкая тень для объема */
+
+  &:hover {
+    background: linear-gradient(135deg, rgb(246, 190, 118), rgb(230, 160, 80)); /* Градиентный фон */
+    transform: translateY(-2px); /* Небольшое поднятие кнопки */
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.15); /* Усиленная тень для эффекта "нажатия" */
+  }
+
+  &:active {
+    transform: translateY(0); /* Возвращаем кнопку в исходное положение */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Снижаем тень */
+  }
+
+  &:disabled {
+    background: rgba(246, 190, 118, 0.4);
+    cursor: not-allowed;
+  }
+}

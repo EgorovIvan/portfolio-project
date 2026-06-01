@@ -1,0 +1,94 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.main-content {
+  display: grid;
+  grid-template-columns: 448px 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.dashboard-header {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-height: 48px;
+}
+
+.balance-card, .currencies-card, .market-cards {
+  background: $card-bg;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.dashboard-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: max-content max-content;
+  gap: 16px;
+}
+
+.table-wrapper {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  flex: 1;
+  overflow-y: auto;
+  max-height: 100%;
+  border-radius: 8px;
+  border: 1px solid $border-color-st;
+}
+
+@media (max-width: 1024px) {
+  .main-content {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .dashboard-info {
+    grid-template-columns: 1fr;
+  }
+
+  .table-wrapper {
+    grid-column-start: 1;
+    grid-column-end: 1;
+  }
+}
+
+/* Кастомизация скроллбара */
+.table-wrapper::-webkit-scrollbar {
+  width: 12px; /* Ширина скроллбара */
+}
+
+/* Стиль дорожки скроллбара */
+.table-wrapper::-webkit-scrollbar-track {
+  background: #f0f0f0; /* Цвет фона дорожки */
+  border-radius: 10px; /* Закругление углов */
+}
+
+/* Стиль ползунка скроллбара */
+.table-wrapper::-webkit-scrollbar-thumb {
+  background: #888; /* Цвет ползунка */
+  border-radius: 10px; /* Закругление углов */
+  border: 2px solid #f0f0f0; /* Обводка вокруг ползунка */
+}
+
+/* Стиль ползунка при наведении */
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #555; /* Цвет ползунка при наведении */
+}
+
+.dashboard-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  color: rgb(148, 163, 184);
+  font-size: 1.1rem;
+  text-align: center;
+}

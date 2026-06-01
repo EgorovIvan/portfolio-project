@@ -1,0 +1,111 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.account-info {
+  width: 100%;
+  //border: 1px solid #ccc;
+  //border-radius: 0.5rem;
+  padding: 0.5rem;
+  @include block-outline;
+  box-sizing: border-box;
+  background: $bg-block-color;
+
+  &__header {
+    text-align: left;
+    margin-bottom: 0.75rem;
+  }
+
+  &__title {
+    color: $title-color-gray;
+  }
+
+  &__balance {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: $title-color-green;
+  }
+
+  &__rows {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  &__row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.375rem;
+    background: $bg-row-color;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0.25rem 0.375rem rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  &__label {
+    position: absolute;
+    top: -0.625rem;
+    left: 0.5rem;
+    font-size: 0.875rem;
+    //color: #555;
+    margin-bottom: 0.5rem;
+    padding: 0 0.375rem; /* Отступы для текста */
+    border-radius: 0.25rem;
+    background: $bg-row-color; /* Фон метки закрывает границу */
+    z-index: 5;
+  }
+
+  &__amount {
+    font-size: 1rem;
+    font-weight: 500;
+    //color: #333;
+  }
+
+  &__percentage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+    font-weight: bold;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.375rem;
+
+    &.profit {
+      color: $text-color-green; // Зелёный цвет для прибыли
+      //background-color: #e6f7ee;
+    }
+
+    &.loss {
+      color: $text-color-red; // Красный цвет для убытков
+      //background-color: #fff1f0;
+    }
+  }
+
+  .arrow {
+    font-size: 0.875rem;
+    margin-left: 0.25rem;
+
+    &.up {
+      color: $text-color-green;
+      width: 0.625rem;
+      height: 0.75rem;
+      background: url("/images/btns/arrow-up.svg") no-repeat;
+      background-size: contain;
+      transform: rotate(180deg);
+    }
+
+    &.down {
+      color: $text-color-red;
+      width: 0.625rem;
+      height: 0.75rem;
+      background: url("/images/btns/arrow-down.svg") no-repeat;
+      background-size: contain;
+    }
+  }
+}

@@ -1,0 +1,216 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-ExtraLight.eot');
+    src: local('Poppins ExtraLight'), local('Poppins-ExtraLight'),
+        url('Poppins/Poppins-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-ExtraLight.woff2') format('woff2'),
+        url('Poppins/Poppins-ExtraLight.woff') format('woff'),
+        url('Poppins/Poppins-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Medium.eot');
+    src: local('Poppins Medium'), local('Poppins-Medium'),
+        url('Poppins/Poppins-Medium.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-Medium.woff2') format('woff2'),
+        url('Poppins/Poppins-Medium.woff') format('woff'),
+        url('Poppins/Poppins-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-LightItalic.eot');
+    src: local('Poppins Light Italic'), local('Poppins-LightItalic'),
+        url('Poppins/Poppins-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-LightItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-LightItalic.woff') format('woff'),
+        url('Poppins/Poppins-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-ExtraLightItalic.eot');
+    src: local('Poppins ExtraLight Italic'), local('Poppins-ExtraLightItalic'),
+        url('Poppins/Poppins-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-ExtraLightItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-ExtraLightItalic.woff') format('woff'),
+        url('Poppins/Poppins-ExtraLightItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Regular.eot');
+    src: local('Poppins Regular'), local('Poppins-Regular'),
+        url('Poppins/Poppins-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-Regular.woff2') format('woff2'),
+        url('Poppins/Poppins-Regular.woff') format('woff'),
+        url('Poppins/Poppins-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-SemiBold.eot');
+    src: local('Poppins SemiBold'), local('Poppins-SemiBold'),
+        url('Poppins/Poppins-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-SemiBold.woff2') format('woff2'),
+        url('Poppins/Poppins-SemiBold.woff') format('woff'),
+        url('Poppins/Poppins-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Black.eot');
+    src: local('Poppins Black'), local('Poppins-Black'),
+        url('Poppins/Poppins-Black.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-Black.woff2') format('woff2'),
+        url('Poppins/Poppins-Black.woff') format('woff'),
+        url('Poppins/Poppins-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-ExtraBoldItalic.eot');
+    src: local('Poppins ExtraBold Italic'), local('Poppins-ExtraBoldItalic'),
+        url('Poppins/Poppins-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-ExtraBoldItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-ExtraBoldItalic.woff') format('woff'),
+        url('Poppins/Poppins-ExtraBoldItalic.ttf') format('truetype');
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-MediumItalic.eot');
+    src: local('Poppins Medium Italic'), local('Poppins-MediumItalic'),
+        url('Poppins/Poppins-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-MediumItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-MediumItalic.woff') format('woff'),
+        url('Poppins/Poppins-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Light.eot');
+    src: local('Poppins Light'), local('Poppins-Light'),
+        url('Poppins/Poppins-Light.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-Light.woff2') format('woff2'),
+        url('Poppins/Poppins-Light.woff') format('woff'),
+        url('Poppins/Poppins-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Bold.eot');
+    src: local('Poppins Bold'), local('Poppins-Bold'),
+        url('Poppins/Poppins-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-Bold.woff2') format('woff2'),
+        url('Poppins/Poppins-Bold.woff') format('woff'),
+        url('Poppins/Poppins-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Thin.eot');
+    src: local('Poppins Thin'), local('Poppins-Thin'),
+        url('Poppins/Poppins-Thin.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-Thin.woff2') format('woff2'),
+        url('Poppins/Poppins-Thin.woff') format('woff'),
+        url('Poppins/Poppins-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-Italic.eot');
+    src: local('Poppins Italic'), local('Poppins-Italic'),
+        url('Poppins/Poppins-Italic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-Italic.woff2') format('woff2'),
+        url('Poppins/Poppins-Italic.woff') format('woff'),
+        url('Poppins/Poppins-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-ThinItalic.eot');
+    src: local('Poppins Thin Italic'), local('Poppins-ThinItalic'),
+        url('Poppins/Poppins-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-ThinItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-ThinItalic.woff') format('woff'),
+        url('Poppins/Poppins-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-BlackItalic.eot');
+    src: local('Poppins Black Italic'), local('Poppins-BlackItalic'),
+        url('Poppins/Poppins-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-BlackItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-BlackItalic.woff') format('woff'),
+        url('Poppins/Poppins-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-BoldItalic.eot');
+    src: local('Poppins Bold Italic'), local('Poppins-BoldItalic'),
+        url('Poppins/Poppins-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-BoldItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-BoldItalic.woff') format('woff'),
+        url('Poppins/Poppins-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-SemiBoldItalic.eot');
+    src: local('Poppins SemiBold Italic'), local('Poppins-SemiBoldItalic'),
+        url('Poppins/Poppins-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-SemiBoldItalic.woff2') format('woff2'),
+        url('Poppins/Poppins-SemiBoldItalic.woff') format('woff'),
+        url('Poppins/Poppins-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins/Poppins-ExtraBold.eot');
+    src: local('Poppins ExtraBold'), local('Poppins-ExtraBold'),
+        url('Poppins/Poppins-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('Poppins/Poppins-ExtraBold.woff2') format('woff2'),
+        url('Poppins/Poppins-ExtraBold.woff') format('woff'),
+        url('Poppins/Poppins-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+

@@ -1,0 +1,54 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.fear-and-greed-index {
+  width: 100%;
+  padding: 0.5rem;
+  @include block-outline;
+  background: rgba(255, 255, 255, 0.05);
+
+  &__title {
+    color: $title-color-gray;
+    text-align: center;
+    margin-bottom: 0.25rem;
+  }
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+
+    tbody {
+      display: block;
+    }
+
+    tr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #eee;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  &__label {
+    font-size: 1rem;
+    //color: #555;
+    //font-weight: 500;
+    text-align: left;
+    flex: 1;
+  }
+
+  &__value {
+    font-size: 1rem;
+    text-align: right;
+    flex: 1;
+    //padding: 0.25rem 0.5rem;
+    //border-radius: 0.25rem;
+    //font-weight: bold;
+    //text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+  }
+}

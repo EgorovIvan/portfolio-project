@@ -1,0 +1,25 @@
+.delete-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+
+  &:hover {
+    transform: scale(1.1); // Небольшое увеличение при наведении
+  }
+
+  &:active {
+    transform: scale(0.95); // Уменьшение при нажатии
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}

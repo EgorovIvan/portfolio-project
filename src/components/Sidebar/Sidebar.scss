@@ -1,0 +1,88 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.sidebar {
+  width: 276px;
+  background: $sidebar-bg;
+  color: $text-color;
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  transition: width $transition-speed;
+  background: linear-gradient(180.00deg, rgb(0, 5, 16), rgb(53, 111, 52) 50%, rgba(78, 255, 159, 0) 100%);
+
+  .logo {
+    @include flex-icon-text;
+    gap: 16px;
+    margin-bottom: 32px;
+    cursor: pointer;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    a {
+      @include flex-icon-text;
+      gap: 12px;
+      padding: 10px 20px;
+      color: $text-color;
+      font-size: 20px;
+      line-height: 1;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+
+      &:hover,
+      &.active {
+        box-sizing: border-box;
+        border: 1px rgb(151, 71, 255);
+        border-radius: 5px;
+        background: #3E784E;
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+.nav-menu {
+  flex-grow: 1;
+}
+
+.nav-menu_footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar-login-btn {
+  @include flex-icon-text;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 20px;
+  font-size: 20px;
+  line-height: 1;
+  color: $text-color;
+  background: transparent;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-sizing: border-box;
+    border: 1px rgb(151, 71, 255);
+    border-radius: 5px;
+    background: #3E784E;
+    transform: scale(1.05);
+  }
+}

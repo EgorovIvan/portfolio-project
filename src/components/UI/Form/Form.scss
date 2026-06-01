@@ -1,0 +1,40 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0 auto;
+  padding: 24px 32px;
+  width: 100%;
+  max-width: 480px;
+  box-sizing: border-box;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  border-radius: 20px;
+  background: radial-gradient(circle at top left, rgba(34, 197, 94, 0.12), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.08), transparent 55%),
+    #020617;
+
+  .form-img {
+    margin-bottom: 16px;
+    width: 60px;
+    aspect-ratio: 1/1;
+  }
+
+  .form-title {
+    color: rgb(255, 255, 255);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 125%;
+    text-align: center;
+  }
+
+  .form-text {
+    margin-bottom: 24px;
+    color: rgb(148, 163, 184);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 125%;
+    text-align: center;
+  }
+}

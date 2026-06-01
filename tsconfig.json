@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "compilerOptions": {
+//    "jsx": "react-jsx",
+//    "module": "ESNext",
+    "lib": ["dom", "esnext"], // Добавьте "dom" для поддержки браузерных типов
+    "typeRoots": ["node_modules/@types", "src"]
+  },
+//  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}

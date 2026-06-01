@@ -1,0 +1,54 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.candlestick-chart {
+  width: 100%;
+  max-width: 80rem;
+  padding: 0.75rem;
+  color: #fff;
+  @include block-outline;
+  box-shadow: none;
+  background-color: #1e1e1e;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+  }
+
+  &__title {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  &__controls {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  &__interval {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+    color: #fff;
+    background-color: transparent;
+    border: 1px solid #555;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: #333;
+    }
+
+    &.active {
+      background-color: #6c63ff;
+      border-color: #6c63ff;
+    }
+  }
+
+  &__graph {
+    max-height: 23rem; // Максимальная высота графика
+    overflow: hidden; // Обрезаем лишнее содержимое
+  }
+}

@@ -1,0 +1,78 @@
+@use "variables" as *;
+@use "reset" as *;
+
+// 1. Основная структура страницы
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $primary-font;
+  color: $text-color;
+  background-color: $background-color;
+  margin: 0 auto;
+  height: 100vh;
+  display: flex;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  margin: 0 auto;
+  background: $background-color;
+  overflow: hidden;
+}
+
+
+// Заголовки и текст
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+  color: $text-color;
+}
+
+h1 { font-size: 48px; }
+h2 { font-size: 40px; }
+h3 { font-size: 32px; }
+h4 { font-size: 28px; }
+h5 { font-size: 24px; }
+h6 { font-size: 20px; }
+
+p {
+  font-size: 16px;
+  line-height: 1.4;
+  color: $text-color;
+}
+
+.icon-black {
+  color: #000;
+}
+
+.icon-white {
+  color: #fff;
+}
+
+// Медиа-запросы (мобильная версия < 768px)
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    padding: 16px;
+    text-align: center;
+  }
+
+  .main-content {
+    padding: 16px;
+  }
+}

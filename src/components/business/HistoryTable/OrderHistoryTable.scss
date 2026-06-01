@@ -1,0 +1,61 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.order-history-table {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  background: $bg-block-color;
+  border-collapse: collapse;
+
+  table {
+    width: 100%;
+
+    thead {
+      overflow: hidden;
+      background: $bg-row-color;
+
+      th {
+        padding: 12px;
+        text-align: left;
+        color: $text-color-green;
+        cursor: pointer;
+        font-size: 16px;
+        position: sticky;
+        top: 0;
+        background: $bg-row-color;
+        box-shadow: 0 2px 2px -1px rgba(0,0,0,0.1);
+        z-index: 1;
+      }
+    }
+
+    tbody {
+      tr {
+        &.even {
+          background: $bg-btn-color;
+        }
+
+        &.odd {
+          background-color: transparent;
+        }
+
+        td {
+          padding: 12px;
+          color: $text-color;
+          font-size: 16px;
+          line-height: 1.2;
+          white-space: nowrap;
+        }
+      }
+    }
+    .side {
+      &.buy {
+        color: #1db954;
+      }
+
+      &.sell {
+        color: #ff4d4f;
+      }
+    }
+  }
+}

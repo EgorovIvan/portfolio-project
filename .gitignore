@@ -1,0 +1,76 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# Vite cache
+.vite/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.env
+.env.*
+!.env.example
+
+# Secrets / certificates
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+ssl/
+secrets/
+credentials*
+
+# Deployment scripts
+deploy.sh
+deploy.ps1
+full-deploy.sh
+quick-deploy.sh
+setup-server.sh
+setup-ssl.sh
+update-ssl.sh
+start-project.sh
+monitor.sh
+
+# Deployment configuration
+docker-compose.prod.yml
+Dockerfile
+Dockerfile.prod
+nginx.conf
+nginx/
+obbi.service
+
+# Deployment instructions / docs
+DEPLOYMENT.md
+README-DEPLOYMENT.md
+ИНСТРУКЦИЯ-РАЗВЕРТЫВАНИЯ.md
+
+# Other obbi monorepo folders (not part of the frontend project)
+/backend/
+/frontend/
+
+# IDE
+.idea/
+
+# Archives
+*.rar
